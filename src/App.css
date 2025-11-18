@@ -1,38 +1,173 @@
-.App {
+/* ====================== */
+/* Estilos generales      */
+/* ====================== */
+body {
+  background: linear-gradient(to bottom right, #d9fbe5, #b6f2d1, #e9fff3);
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+  color: #1a2e22;
+}
+
+/* ====================== */
+/* Contenedor principal   */
+/* ====================== */
+.contenedor-principal {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding-bottom: 30px;
+}
+
+/* ====================== */
+/* Header                 */
+/* ====================== */
+.header {
+  background: linear-gradient(to right, #4ade80, #22c55e, #16a34a);
+  color: white;
+  padding: 40px 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 20px;
+  object-fit: cover;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.header h1 {
+  font-size: 42px;
+  margin: 10px 0 5px;
+}
+
+.header h2 {
+  font-size: 22px;
+  font-weight: 500;
+  opacity: 0.9;
+  margin: 5px 0 15px;
+}
+
+.header p {
+  font-size: 16px;
+}
+
+/* ====================== */
+/* Secciones              */
+/* ====================== */
+.seccion {
+  padding: 30px;
+  margin: 20px;
+  background-color: #f4fdf7;
+  border-radius: 14px;
+  border: 1px solid #d1fae5;
+}
+
+/* Título de sección */
+.titulo-seccion {
+  font-size: 24px;
+  font-weight: 700;
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+/* ====================== */
+/* Cards (Experiencia/Educación) */
+/* ====================== */
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 4px solid #34d399;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #064e3b;
+  margin: 5px 0;
+}
+
+.empresa {
+  color: #16a34a;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.periodo {
+  background-color: #dcfce7;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+  margin: 5px 0;
+  color: #166534;
+}
+
+/* ====================== */
+/* Habilidades            */
+/* ====================== */
+.habilidad-container {
+  margin-bottom: 15px;
+}
+
+.habilidad-container span {
+  font-weight: 600;
+  color: #064e3b;
+}
+
+.barra-fondo {
+  background: #dcfce7;
+  border-radius: 10px;
+  width: 100%;
+  height: 15px;
+  margin-top: 5px;
+  overflow: hidden;
+}
+
+.barra-llena {
+  background: #2a6640;
+  height: 100%;
+  width: 0; /* inicia vacía */
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out;
+}
+
+/* ====================== */
+/* Animar barras al cargar */
+/* ====================== */
+.habilidad-container.loaded .barra-llena {
+  width: var(--nivel);
+}
+
+/* ====================== */
+/* Responsive             */
+/* ====================== */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 32px;
+  }
+  .header h2 {
+    font-size: 18px;
+  }
+  .seccion {
+    padding: 20px;
+    margin: 10px;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
