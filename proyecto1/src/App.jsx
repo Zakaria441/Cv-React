@@ -1,9 +1,16 @@
+import React from 'react'   // Importamos React y el archivo de estilos CSS para que el diseño se aplique
+import './App.css'
+
+// Componente principal: contiene todo el CV.
+// En React, un componente es una función que devuelve JSX (HTML dentro de JavaScript).
 
 function App() {
   
   return (
+        // Contenedor general: la "hoja" blanca con bordes redondeados y sombra
     <div className="contenedor-principal">
-      {/* Header */}
+      {/* Header , Foto de perfil, nombre, título profesional y datos de contacto.
+          Tiene un fondo con degradado */}
       <div className="header">
         <img
           src="https://randomuser.me/api/portraits/men/32.jpg"
@@ -15,7 +22,7 @@ function App() {
         <p>📧 zakaria@example.com | 📱 600-123-456 | 📍 Zaragoza, España</p>
       </div>
 
-      {/* Sobre Mí */}
+      {/* Sobre Mí , Breve descripción de mi perfil profesional */}
       <div className="seccion">
         <h2 className="titulo-seccion">Sobre Mí</h2>
         <p>
@@ -25,7 +32,8 @@ function App() {
         </p>
       </div>
 
-      {/* Habilidades */}
+      {/* Habilidades ,Cada habilidad es una etiqueta visual (mínimo 4).
+          Para añadir otra, copia y pega un <div className="habilidad"> */}
       <div className="seccion">
         <h2 className="titulo-seccion">Habilidades</h2>
         <div className="lista-habilidades">
@@ -36,7 +44,8 @@ function App() {
         </div>
       </div>
 
-      {/* Experiencia */}
+      {/* Experiencia , Mínimo 2 trabajos o prácticas.
+          Cada uno incluye: puesto, empresa, periodo y descripción */}
       <div className="seccion">
         <h2 className="titulo-seccion">Experiencia</h2>
 
@@ -55,7 +64,8 @@ function App() {
         </div>
       </div>
 
-      {/* Educación */}
+      {/* Educación , Estudios realizados: título, centro educativo y años.
+          Reutiliza los mismos estilos que la experiencia*/}
       <div className="seccion">
         <h2 className="titulo-seccion">Educación</h2>
 
@@ -72,4 +82,6 @@ function App() {
   
 }
 
+
+// Exportamos el componente para poder usarlo en main.jsx
 export default App

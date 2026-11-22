@@ -1,4 +1,6 @@
-/* Fondo general minimalista con tonos verdes claros */
+/* ====================== */
+/* Estilos generales      */
+/* ====================== */
 body {
   background: linear-gradient(to bottom right, #d9fbe5, #b6f2d1, #e9fff3);
   min-height: 100vh;
@@ -8,7 +10,9 @@ body {
   color: #1a2e22;
 }
 
-/* Contenedor principal del CV */
+/* ====================== */
+/* Contenedor principal   */
+/* ====================== */
 .contenedor-principal {
   max-width: 1000px;
   margin: 0 auto;
@@ -16,13 +20,16 @@ body {
   border-radius: 18px;
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
   overflow: hidden;
+  padding-bottom: 30px;
 }
 
-/* Header con degradado verde moderno */
+/* ====================== */
+/* Header                 */
+/* ====================== */
 .header {
   background: linear-gradient(to right, #4ade80, #22c55e, #16a34a);
   color: white;
-  padding: 40px;
+  padding: 40px 20px;
   text-align: center;
 }
 
@@ -47,7 +54,13 @@ body {
   margin: 5px 0 15px;
 }
 
-/* Secciones */
+.header p {
+  font-size: 16px;
+}
+
+/* ====================== */
+/* Secciones              */
+/* ====================== */
 .seccion {
   padding: 30px;
   margin: 20px;
@@ -63,29 +76,27 @@ body {
   margin-bottom: 15px;
 }
 
-/* Habilidades */
-.lista-habilidades {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.habilidad {
-  background: #e1fcef;
-  padding: 10px 20px;
-  border-radius: 20px;
-  border: 1.5px solid #34d399;
-  font-weight: 600;
-  color: #064e3b;
-}
-
-/* Experiencia y educación */
+/* ====================== */
+/* Cards (Experiencia/Educación) */
+/* ====================== */
+.card,
 .item-experiencia {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
   border-left: 4px solid #34d399;
-  padding-left: 20px;
-  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
+.card:hover,
+.item-experiencia:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3,
 .item-experiencia h3 {
   font-size: 20px;
   font-weight: 700;
@@ -107,5 +118,72 @@ body {
   font-size: 14px;
   margin: 5px 0;
   color: #166534;
+}
+
+/* ====================== */
+/* Habilidades (versión lista simple) */
+/* ====================== */
+.lista-habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.habilidad {
+  background: #e1fcef;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1.5px solid #34d399;
+  font-weight: 600;
+  color: #064e3b;
+}
+
+/* ====================== */
+/* Habilidades con barras animadas */
+/* ====================== */
+.habilidad-container {
+  margin-bottom: 15px;
+}
+
+.habilidad-container span {
+  font-weight: 600;
+  color: #064e3b;
+}
+
+.barra-fondo {
+  background: #dcfce7;
+  border-radius: 10px;
+  width: 100%;
+  height: 15px;
+  margin-top: 5px;
+  overflow: hidden;
+}
+
+.barra-llena {
+  background: #2a6640;
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out;
+}
+
+.habilidad-container.loaded .barra-llena {
+  width: var(--nivel);
+}
+
+/* ====================== */
+/* Responsive             */
+/* ====================== */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 32px;
+  }
+  .header h2 {
+    font-size: 18px;
+  }
+  .seccion {
+    padding: 20px;
+    margin: 10px;
+  }
 }
 
